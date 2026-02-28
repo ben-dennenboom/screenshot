@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <!-- Blue rounded background -->
+  <rect width="128" height="128" rx="24" fill="#2563EB"/>
+  <!-- Camera body -->
+  <rect x="16" y="46" width="96" height="62" rx="10" fill="white"/>
+  <!-- Viewfinder bump -->
+  <rect x="46" y="34" width="36" height="20" rx="7" fill="white"/>
+  <!-- Lens ring -->
+  <circle cx="64" cy="77" r="22" fill="white"/>
+  <!-- Lens aperture -->
+  <circle cx="64" cy="77" r="13" fill="#2563EB"/>
+  <!-- Lens shine -->
+  <circle cx="57" cy="70" r="4" fill="white" fill-opacity="0.55"/>
+</svg>
